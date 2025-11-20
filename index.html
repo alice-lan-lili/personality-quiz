@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What Boba Flavor Are You?</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Landing Page -->
+    <div id="landing-page" class="page active">
+        <div class="container">
+            <div class="landing-content">
+                <h1 class="title">What Boba Flavor Are You?</h1>
+                <p class="subtitle">Discover your perfect boba match based on your personality</p>
+                <button id="start-btn" class="btn btn-primary">Start Quiz</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quiz Page -->
+    <div id="quiz-page" class="page">
+        <div class="container">
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div id="progress-fill" class="progress-fill"></div>
+                </div>
+                <p class="progress-text"><span id="current-question">1</span> / <span id="total-questions">8</span></p>
+            </div>
+
+            <div class="question-container">
+                <h2 id="question-text" class="question-text"></h2>
+                <div id="answers-container" class="answers-container"></div>
+                <button id="next-btn" class="btn btn-primary" disabled>Next</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Results Page -->
+    <div id="results-page" class="page">
+        <div class="container">
+            <div class="results-content">
+                <h1 class="results-title">You are...</h1>
+                <div id="flavor-display" class="flavor-display">
+                    <div class="flavor-emoji" id="flavor-emoji"></div>
+                    <h2 id="flavor-name" class="flavor-name"></h2>
+                </div>
+                <div id="flavor-description" class="flavor-description"></div>
+                <div class="results-actions">
+                    <button id="retake-btn" class="btn btn-secondary">Retake Quiz</button>
+                    <button id="share-btn" class="btn btn-primary">Share Results</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
